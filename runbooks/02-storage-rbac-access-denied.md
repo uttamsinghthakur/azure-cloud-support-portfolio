@@ -19,7 +19,7 @@
 
 ## Diagnostic Commands (Read-Only First)
 
-Replace `demo-rg`, `demostorageacct`, and `<principal-object-id>` with your values.
+Replace `demo-rg` and `demostorageacct` with your values.
 
 ### 1. Inspect Storage Account Security & Network Settings
 ```bash
