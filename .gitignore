@@ -1,0 +1,29 @@
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.cer
+*.publishsettings
+*.json.secret
+
+# Terraform state and local artifacts
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+
+# Logs and temporary diagnostic dumps
+*.log
+diagnostics/
+*.tmp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
